@@ -7,6 +7,9 @@ https://us04web.zoom.us/j/2826151189?pwd=a1hpRmFvQ2ltdWRKcHhuajkvQXEvQT09
 
 Meeting ID: 282 615 1189
 
+We should control meeting time and frequency, makes issues and docs more detail. 
+For urgent task feel free open a call.   
+
 ## Project management
 
 We follow the GH workflow https://docs.github.com/en.
