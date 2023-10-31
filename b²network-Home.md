@@ -1,5 +1,3 @@
-# Welcome to the docs wiki!
-
 ## Regular meetings
 
 Every Monday, Wednesday and Friday
