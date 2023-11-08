@@ -17,3 +17,5 @@ Every developer need read 'Collaborative coding' and 'Project management' sectio
 especially https://docs.github.com/en/issues/managing-your-tasks-with-tasklists.
 
 b²network project board https://github.com/orgs/b2network/projects/2/views/2
+
+## Sharing
