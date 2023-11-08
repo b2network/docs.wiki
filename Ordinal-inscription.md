@@ -33,7 +33,7 @@ when we say how many bitcoins we have, we actually mean the number of bitcoins s
 **For example, if I get 50 BTC in Genesis block or CoinBase block, the corresponding Input and Output are**
 
 ```
-### inputs //为空
+### inputs //nil
 ### outputs : addr_a:[0 -> 4,999,999,999] sats
 ```
 
