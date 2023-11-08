@@ -1,1 +1,1 @@
-- [Ordinal inscription]()
+- [Ordinal inscription](https://github.com/b2network/docs/wiki/Ordinal-inscription)
