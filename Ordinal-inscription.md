@@ -70,7 +70,7 @@ A°B′C″D‴
 ╰─────── Cycle, numbered starting from 0
 ```
 
-more information, you can see ordinal handbook.
+more information, you can see [ordinal handbook](https://docs.ordinals.com/overview.html).
 
 What is the Ordinals Inscription?
 ---------------------------------
